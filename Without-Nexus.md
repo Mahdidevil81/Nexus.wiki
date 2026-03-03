@@ -1,0 +1,3 @@
+Welcome to the Nexus wiki!
+The NEXUS Project is an advanced neural interface designed to unlock the hidden potential of Europe’s digital heritage. Using the Europeana API, NEXUS analyzes metadata to extract what we call the 'Luminous Essence' of historical artifacts.
+Our framework bridge the gap between static archival data and dynamic AI visualization. We are not just cataloging history; we are re-animating it through light and frequency analysis. NEXUS is built to be a scalable, intelligent ecosystem that serves the global awakening by making culture interactive, radiant, and accessible to the new digital era."
